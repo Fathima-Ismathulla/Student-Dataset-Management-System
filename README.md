@@ -1,4 +1,6 @@
 # Student-Dataset-Management-System
+manage a structured student dataset
+
 Requirements
 
 Create a dataset of 20 students.
