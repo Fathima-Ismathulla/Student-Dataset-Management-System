@@ -4,6 +4,7 @@ Requirements
 Create a dataset of 20 students.
 
 Store:
+
 Student ID,
 Age,
 Math Marks,
@@ -12,6 +13,7 @@ English Marks,
 AI Marks.
 
 Display:
+
 Shape,
 Dimensions,
 Size,
